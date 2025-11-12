@@ -1,0 +1,27 @@
+/* Fundo do Bem 10 */
+body {
+    /* Gradiente Linear nas cores do Omnitrix (Verde e Preto/Cinza) */
+    background-image: linear-gradient(
+        /* Direção do Gradiente: Da esquerda (left) para a direita (right) */
+        to right,
+        /* Verde Principal do Omnitrix */
+        #328336 0%,  /* Começa com o verde */
+        /* Verde Mais Claro */
+        #64cc4f 50%, /* Atinge o verde claro no meio */
+        /* Preto/Cinza Escuro */
+        #222222 100% /* Termina com o preto/cinza escuro */
+    );
+    
+    /* Propriedades adicionais para um fundo de página completa */
+    min-height: 100vh;
+    margin: 0;
+    
+    /* (Opcional) Adiciona uma cor de fallback sólida, caso o gradiente não carregue */
+    background-color: #328336; 
+}
+
+/* Opcional: Estilo para o texto ficar visível no fundo escuro */
+h1, h2, p {
+    color: #fbfbfd; /* Branco claro */
+    font-family: Arial, sans-serif;
+}
